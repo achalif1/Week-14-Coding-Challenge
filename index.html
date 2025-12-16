@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF=8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Membership Registration Form</title>
+    <link rel="stylesheet" href="stylesheet.css">
+</head>
+<body>
+    <form name="membership-form" face="Roboto">
+        <h2>Membership Registration</h2>
+        <div class="formgroup">
+            <label for="first-name">First Name:</label>
+            <input name="first-name" id="first-name" type="text" required>
+        </div>
+        <div class="formgroup">
+            <label for="last-name">Last Name:</label>
+            <input name="last-name" id="last-name" type="text" required>
+        </div>
+        <div class="formgroup">
+            <label for="email-address">Email:</label>
+            <input name="email" id="email" type="text" required>
+        </div>
+        <div class="formgroup">
+            <label for="password">Password:</label>
+            <input name="password" id="password" type="text" required>
+        </div>
+        <div class="formgroup">
+            <label>Membership Type</label>
+            <input name="membership" id="basic" type="radio" value="basic" required>
+            <label for="basic">Basic</label>
+            <input name="membership"  id="premium" type="radio" value="premium" required>
+            <label for="premium">Premium</label>
+            <input name="membership" id="VIP" type="radio" value="VIP" required>
+            <label for="VIP">VIP</label>
+        </div>
+        <button type="submit">Register</button>
+    </form>
+</body>
+</html>
